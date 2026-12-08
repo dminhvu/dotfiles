@@ -72,6 +72,7 @@ fi
 say "fish: config, plugins (fisher) and the Tide prompt"
 put "$DIR/fish/config.fish"  "$HOME/.config/fish/config.fish"
 put "$DIR/fish/fish_plugins" "$HOME/.config/fish/fish_plugins"
+put "$DIR/fish/conf.d/claude-shortcuts.fish" "$HOME/.config/fish/conf.d/claude-shortcuts.fish"
 fish -c 'curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source; and fisher update' </dev/null
 fish "$DIR/fish/tide.fish" </dev/null
 

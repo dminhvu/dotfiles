@@ -16,6 +16,7 @@ It asks for the sudo password and, the first time, a git name and email. Run it 
 
 - **fish** as the default shell, with [fisher](https://github.com/jorgebucaran/fisher) plugins: [Tide](https://github.com/IlanCosman/tide) prompt, nvm.fish, autopair, z, autovenv, sponge
 - **Tide** prompt settings (`fish/tide.fish`)
+- **Claude shortcuts** (`fish/conf.d/claude-shortcuts.fish`): `hq`, `wsj`, `study`, `study-<module>` cd into the folder and open Claude; extra words go to `claude` (`hq -c`)
 - **Hack Nerd Font** for the terminal, **JetBrains Mono** for the editor
 - **git**: auto upstream on push, `gh` as the GitHub credential helper; name and email go in `~/.gitconfig.local`
 - **VS Code**: settings, keybindings and extensions (`vscode/`)
